@@ -38,7 +38,7 @@
         "drupal/fivestar": "^1.0@alpha",
         "drupal/flag": "^4.0@beta",
         "drupal/form_mode_control": "^2.4",
-        "drupal/gin": "^3.0@RC",
+        "drupal/gin": "^4.1",
         "drupal/google_tag": "^2.0",
         "drupal/honeypot": "^2.2",
         "drupal/image_styles_builder": "^1.1",
