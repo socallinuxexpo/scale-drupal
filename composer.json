@@ -64,7 +64,8 @@
         "drupal/webform": "^6.2",
         "drush/drush": "^12.2",
         "pantheon-systems/drupal-integrations": "^10",
-        "pantheon-upstreams/upstream-configuration": "dev-main"
+        "pantheon-upstreams/upstream-configuration": "dev-main",
+        "psy/psysh": ">=0.12.19 <0.12.22"
     },
     "conflict": {
         "drupal/drupal": "*"
