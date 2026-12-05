@@ -38,7 +38,7 @@
         "drupal/fivestar": "^1.0@alpha",
         "drupal/flag": "^4.0@beta",
         "drupal/form_mode_control": "^2.4",
-        "drupal/gin": "^3.0@RC",
+        "drupal/gin": "^4.1",
         "drupal/google_tag": "^2.0",
         "drupal/honeypot": "^2.2",
         "drupal/image_styles_builder": "^1.1",
@@ -64,7 +64,8 @@
         "drupal/webform": "^6.2",
         "drush/drush": "^12.2",
         "pantheon-systems/drupal-integrations": "^10",
-        "pantheon-upstreams/upstream-configuration": "dev-main"
+        "pantheon-upstreams/upstream-configuration": "dev-main",
+        "psy/psysh": ">=0.12.19 <0.12.22"
     },
     "conflict": {
         "drupal/drupal": "*"
